@@ -1,26 +1,39 @@
 {
-  "title": "Two Different Goals: Dissociating the Machine Mind from Artificial Intelligence（两个不同的目标：机器之心与人工智能的概念解绑）",
-  "version": "v1.0.3",
+  "title": "Two Different Goals: Dissociating the Machine Mind from Artificial Intelligence",
+  "version": "v1.1.0",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "<p>Public discourse, industry roadmaps, and parts of the academy read machine intelligence and the machine mind as one road with milestones. This paper defends the opposite as a matter of conceptual hygiene: artificial intelligence and the machine heart (机器之心) are two different goals, and the difference is teleological, not metaphysical. Artificial intelligence is an engineering goal — functional intelligence in the service of human practice — whose success criteria are public, dense, and continuously improving. The machine heart is a realization goal — mind-structure genuinely instantiated in a non-biological substrate — pursued as science and engineering, yet still without a consensus third-person criterion. Four contributions: a genealogy of the two goals' independent formation; a pathology of the binding in four mechanisms (conceptual slippage, narrative structure, commercial incentive, linguistic inertia); the unbundling postulate on a teleological axis, with the progress-transfer illusion as its central corollary; and normative consequences — dual-track governance, full normativity of the AI goal without any mind verdict, and vocabulary hygiene — with explicit rejection clauses.</p><p>v1.0.2 (2026-11-11): layout fixes only — the date line removed from both editions' title blocks, and the English edition's ctex-localized headings restored to English (Abstract; Figure/Table), with the Chinese term anchors (机器之心) and bibliography original-title glosses retained. EN 15 pp / ZH 12 pp; no changes to text content or numbers.</p>",
+  "description": "Public discourse, industry roadmaps, and parts of the academy read machine intelligence and machine mind as one road with milestones: the smarter the machine, the closer to mind. This paper defends the opposite as a matter of conceptual hygiene: artificial intelligence and the machine mind (机器之心) are two different goals, and the difference is teleological, not metaphysical. The first is an engineering goal (functional intelligence in the service of human practice), whose success criteria are public, dense, and continuously improving. The second is a realization goal (mind-structure genuinely instantiated, not merely simulated, in a non-biological substrate), imagined as achievable and pursued as science and engineering, but still without a consensus third-person criterion. We make four contributions. (1) A genealogy showing that the two goals formed and institutionalized independently, a separation that has been described before and lamented: Turing's founding text bracketed consciousness while fixing a behavioral criterion; machine consciousness matured into a separate field with its own journals, workshops, and normative agenda; and a 2023–2026 dissociation wave has been converging on the same conclusion from the assessment, theory, relevance, and diagnosis sides. (2) A pathology of the binding in four mechanisms: conceptual slippage, narrative structure, commercial incentive, and linguistic inertia. (3) The unbundling postulate on a teleological axis (distinct from Searle's metaphysical weak/strong distinction, Block's property distinction, indicator-based assessment frameworks, and relevance arguments), with the progress-transfer illusion as its central corollary: because the goals are bound together in discourse, measured capability progress is silently booked as progress toward mind, which by itself explains public over-attribution of mind, personhood panics at capability milestones, the marketing potency of “AGI”, and, in the reverse direction, the dismissal of capable tools as “mere statistics”. (4) Normative consequences (dual-track governance, full normativity of the engineering goal without any mind verdict, and separation of capability claims from mind claims in discourse), together with rejection clauses stating what findings would re-merge the goals. The paper closes by locating the postulate within the human-referential fitting theory of AGI, whose boundary clauses have presupposed this unbundling all along.",
   "creators": [
     {
-      "name": "Yugui Yu",
+      "name": "Yu, Yugui",
       "affiliation": "YYG Strategy Lab",
-      "orcid": "https://orcid.org/0009-0001-7217-4179"
+      "orcid": "0009-0001-7217-4179"
     }
   ],
   "keywords": [
-    "machine consciousness",
     "artificial general intelligence",
+    "AGI",
     "machine mind",
-    "conceptual hygiene",
-    "dual-track governance",
+    "machine consciousness",
+    "consciousness",
+    "conceptual engineering",
+    "conceptual demarcation",
+    "teleology",
+    "progress-transfer illusion",
+    "AI governance",
+    "personhood",
+    "moral status",
+    "anthropomorphism",
+    "functionalism",
     "human-referential fitting theory",
     "机器之心",
     "机器意识",
-    "概念解绑"
+    "人工智能",
+    "概念解绑",
+    "进步转账错觉",
+    "人工智能治理",
+    "人本拟合论"
   ],
   "license": "cc-by-4.0",
   "language": "eng",
@@ -30,7 +43,54 @@
       "identifier": "https://github.com/yuyuguilab/machine-heart-two-goals",
       "relation": "isSupplementTo",
       "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.23391808",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23355929",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23488465",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://yuyuguilab.github.io/",
+      "relation": "references",
+      "resource_type": "publication"
     }
   ],
-  "notes": "Manuscript in English and Chinese editions (paper.pdf / paper_zh.pdf). Part of the human-referential fitting theory program; companion theory paper: doi:10.5281/zenodo.23391808."
+  "additional_descriptions": [
+    {
+      "description": "Manuscript in English and Chinese editions (paper.pdf / paper_zh.pdf), licensed CC BY 4.0. Author contact: they4897@gmail.com. The paper is part of the human-referential fitting theory program (concept DOI 10.5281/zenodo.23391808). The separation of the two goals is not claimed as new: it has been stated before as a description, and lamented (Reggia, Katz, and Davis 2020). What is claimed as new is the postulate that defends the separation, with its diagnosis and corollaries; that claim is search-relative, and the precedent-search log is Appendix A of both editions. A search of Chinese-language databases has not been carried out, and the paper says so where it draws on Chinese-language sources. Two events are cited from their primary documents, which are open letters rather than publications: the 2023 open letter that branded integrated information theory pseudoscience (124 signatories), and the 2018 open letter by more than 150 experts against the European Parliament's “electronic persons” category.",
+      "type": {
+        "id": "notes"
+      }
+    },
+    {
+      "description": "公共话语、产业路线图与学界的部分讨论，把机器智能与机器之心读成一条带里程碑的路：机器越智能，离“心”越近。本文从概念辨析的立场为相反的命题辩护：人工智能与机器之心是两个不同的目标，且这一差异是目的论的，不是形而上学的。前者的工程目标（服务于人类实践的功能智能），其成功判据公开、密集、持续改进；后者的实现目标（心/意识结构在非生物基底上的真正实现，而非表现的模拟），被想象为可实现、被其研究共同体当作科学与工程来追求，但其判据问题至今没有共识性的第三人称答案。本文作出四项贡献。（1）谱系考察表明两个目标各自独立成形并制度化，这一分离此前已有人描述并引以为憾：图灵的奠基性文本在确立行为判据的同时搁置了意识；机器意识成熟为一个拥有专属期刊、研讨会与自身规范议程的独立领域；2023–2026 年间，一股“解绑浪潮”又从评估侧、理论侧、相关性侧与诊断侧分别汇聚到同一结论。（2）给出“绑定”的四机制诊断：概念滑坡、叙事结构、商业激励、语言惯性。（3）在目的论轴上陈述解绑主张（有别于 Searle 的形而上学式弱/强 AI 区分、Block 的属性区分、指标式评估框架与相关性论证），并以进步转账错觉为其核心推论：由于两个目标在话语中被绑定，可测量的能力进步被悄悄记作朝向心的进步；仅此一举就解释了公众对机器心的过度归属、能力里程碑处的人格恐慌、“AGI”的营销效力，以及反方向的转账（把得力工具贬斥为“不过是统计学”）。（4）陈述规范后果（双轨治理、工程目标无须等待心的判决即承载全部规范性、话语分栏），并给出证伪条款：何种发现将使两个目标重新合并。文末把这一主张安放进 AGI 人本拟合论之中：理论的边界条款一直在预设这一解绑。",
+      "type": {
+        "id": "abstract"
+      },
+      "lang": {
+        "id": "zho"
+      }
+    }
+  ],
+  "additional_titles": [
+    {
+      "title": "两个不同的目标：机器之心与人工智能的概念解绑",
+      "lang": {
+        "id": "zho"
+      },
+      "type": {
+        "id": "translated-title"
+      }
+    }
+  ]
 }
